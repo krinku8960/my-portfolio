@@ -167,29 +167,31 @@ document.addEventListener("DOMContentLoaded", function () {
 
  // ===== MR TUTORIALS GYAN POSTER =====
 
-const posterPopup = document.getElementById("posterPopup");
-const posterClose = document.getElementById("posterClose");
+// const posterPopup = document.getElementById("posterPopup");
+// const posterClose = document.getElementById("posterClose");
 
 // Disable background scrolling
-document.body.style.overflow = "hidden";
 
-// Close Poster Function
-posterClose.addEventListener("click", function () {
+// document.body.style.overflow = "hidden";
 
-    posterPopup.style.display = "none";
+// // Close Poster Function
+// posterClose.addEventListener("click", function () {
 
-    // Restore Website Scrolling
-    document.body.style.overflow = "";
+//     posterPopup.style.display = "none";
 
-});
+//     // Restore Website Scrolling
+//     document.body.style.overflow = "";
+
+// });
 
 // Prevent Background Scroll
-posterPopup.addEventListener("wheel", function (e) {
 
-    if (!e.target.closest(".poster-container")) {
-        e.preventDefault();
-    }
+// posterPopup.addEventListener("wheel", function (e) {
 
-}, { passive: false });
+//     if (!e.target.closest(".poster-container")) {
+//         e.preventDefault();
+//     }
+
+// }, { passive: false });
 
 // poster maker  end----------------------------------------------------------------------------------------------------------------------------
